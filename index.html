@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Position and Animation</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            color: black;
+        }
+
+        /* Product Cards */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px;
+        }
+
+        .card {
+            position: relative;
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 180px;
+            height: 150px;
+        }
+
+        .discount {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: red;
+            color: white;
+            padding: 5px;
+        }
+
+        /* Button Animation */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.2);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <span class="discount">20% OFF</span>
+            <img src="https://picsum.photos/id/250/200/150">
+            <h3>Product 1</h3>
+            <p>Price: ₹500</p>
+        </div>
+
+        <div class="card">
+            <span class="discount">30% OFF</span>
+            <img src="https://picsum.photos/id/26/200/150">
+            <h3>Product 2</h3>
+            <p>Price: ₹700</p>
+        </div>
+
+        <div class="card">
+            <span class="discount">15% OFF</span>
+            <img src="https://picsum.photos/id/119/200/150">
+            <h3>Product 3</h3>
+            <p>Price: ₹900</p>
+        </div>
+
+    </div>
+
+    <h2>Button Animation</h2>
+
+    <button>Shop Now</button>
+
+</body>
+</html>
